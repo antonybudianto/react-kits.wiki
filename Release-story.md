@@ -1,3 +1,5 @@
+Lerna will handle the package releases, including bumping the version, update the dependents version, and publishing. 
+
 ```sh
 $ npm run release
 
